@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zabytki Krzeszowic</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        Historical landmarks in Krzeszowice
+        <img class="list" onclick="toggleArrow()" src="down-arrow.png" alt="Toggle List">
+        <a href="map-icon.html">
+            <img class="map-icon" src="map icon.jpg" alt="Map Icon">
+        </a>
+    </div>
+
+    <!-- Lista zabytków -->
+    <div class="listgui" id="listgui">
+        <a class="card" href="Pałac_Potockich.html">Pałac Potockich</a>
+        <a href="Zamek_w_Rudnie.html" class="monument" >Zamek w Rudnie</a>
+        <a href="Synagoga.html" class="monument">Synagoga</a>
+        <a href="Krzyż_milenijny.html" class="monument">Krzyż Milenijny</a>
+        <a href="Brama_siedlecka.html" class="monument">Brama Siedlecka</a>
+        <a href="Brama_zwierzyniecka.html" class="monument">Brama Zwierzyniecka</a>
+        <a href="Klasztor_w_Czernej.html" class="monument">Klasztor w Czernej</a>
+        <a href="Kościół_Marcina.html" class="monument">Kościół św. Marcina</a>
+        <a href="Łazienki_Zofia.html" class="monument">Łazienki Zofia</a>
+        <a href="Kościół_w_Nowej_Górze.html" class="monument">Kościół w Nowej Górze</a>
+        <a href="Browar_Tenczynek.html" class="monument">Browar Tenczynek</a>
+        <a href="Pomnik_w_Nowej_Górze.html" class="monument">Pomnik w Nowej Górze</a>
+        <a href="Dom_Rekolekcyjny_Siedlec.html" class="monument">Dom rekolekcyjny Sióstr NDChP</a>
+        <a href="Kościół_w_Tenczynku.html.html" class="monument">Kościół w Tenczynku</a>
+        <a href="Cmentarz_w_Krzeszowicach.html" class="monument">Cmentarz w Krzeszowicach</a>
+        <a href="Zdrój_Główny.html" class="monument">Zdrój główny</a>
+        <a href="Kolej_Sztolnia.html" class="monument">Kolej wąskowa na sztolni</a>
+        <a href="Kościół_w_Paczółtowicach.html" class="monument">Kościół w Paczółtowicach</a>
+        <a href="Stary_Młyn.html" class="monument">Stary młyn</a>
+        <a href="Vauxhall.html" class="monument">Vauxhall</a>
+        <a href="Sztolnia.html" class="monument">Sztolnia</a>
+    </div>
+
+    <!-- Ramka z tekstem, większa i pod listą -->
+    <div class="center-frame">
+        <div class="frame-text">
+       The Potocki Palace in Krzeszowice, located in the western part of the city, has long attracted many tourists. The palace was designed in the Italian style by the Italian architect Franciszek Maria Lanci. Its first owner was Adam Józef Potocki, a member of one of the wealthiest noble families in Poland. Construction lasted approximately 30 years and was completed in 1850.
+During World War II, the palace was managed by the German war criminal Hans Frank, who was sentenced to death by hanging by the International Military Tribunal in Nuremberg on October 1, 1946, for his crimes. After the end of the war, the Potocki family estate was confiscated by the communist authorities.
+The palace then served as an educational center and later as a care home for children and youth, where figures such as the singer Sława Przybylska, journalist Stefan Bratkowski, his brother Andrzej Bratkowski, and Jan Zaleski were raised. In 2006, scenes for the play Zwierzoczłekoupiór were filmed there, and in 2007, it served as a set for the film Declaration of Immortality. In 2016, the Potocki family regained ownership of the palace, which unfortunately continues to fall further into ruin each year.
+Would you like to know more about the Potocki family history or the architectural details of the palace?
+</div>
+    </div>
+
+    <script>
+        function toggleArrow() {
+            const arrow = document.querySelector(".list");
+            const listgui = document.getElementById("listgui");
+            arrow.classList.toggle("rotate");
+            listgui.classList.toggle("show");
+        }
+    </script>
+
+<div class="gallery">
+    <img src="Pałac1.jpeg" alt="zdjęcie 1">
+    <img src="P2.jpeg" alt="zdjęcie 2">
+    <img src="p3.jpeg" alt="zdjęcie 3">
+</div>
+
+</body>
+</html>

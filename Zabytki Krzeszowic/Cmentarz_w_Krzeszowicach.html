@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zabytki Krzeszowic</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        Historical landmarks in Krzeszowice
+        <img class="list" onclick="toggleArrow()" src="down-arrow.png" alt="Toggle List">
+        <a href="map-icon.html">
+            <img class="map-icon" src="map icon.jpg" alt="Map Icon">
+        </a>
+    </div>
+
+    <!-- Lista zabytków -->
+    <div class="listgui" id="listgui">
+        <a class="card" href="Pałac_Potockich.html">Pałac Potockich</a>
+        <a href="Zamek_w_Rudnie.html" class="card" >Zamek w Rudnie</a>
+        <a href="Synagoga.html" class="monument">Synagoga</a>
+        <a href="Krzyż_milenijny.html" class="monument">Krzyż Milenijny</a>
+        <a href="Brama_siedlecka.html" class="monument">Brama Siedlecka</a>
+        <a href="Brama_zwierzyniecka.html" class="monument">Brama Zwierzyniecka</a>
+        <a href="Klasztor_w_Czernej.html" class="monument">Klasztor w Czernej</a>
+        <a href="Kościół_Marcina.html" class="monument">Kościół św. Marcina</a>
+        <a href="Łazienki_Zofia.html" class="monument">Łazienki Zofia</a>
+        <a href="Kościół_w_Nowej_Górze.html" class="monument">Kościół w Nowej Górze</a>
+        <a href="Browar_Tenczynek.html" class="monument">Browar Tenczynek</a>
+        <a href="Pomnik_w_Nowej_Górze.html" class="monument">Pomnik w Nowej Górze</a>
+        <a href="Dom_Rekolekcyjny_Siedlec.html" class="monument">Dom rekolekcyjny Sióstr NDChP</a>
+        <a href="Kościół_w_Tenczynku.html" class="monument">Kościół w Tenczynku</a>
+        <a href="Cmentarz_w_Krzeszowicach.html" class="monument">Cmentarz w Krzeszowicach</a>
+        <a href="Zdrój_Główny.html" class="monument">Zdrój główny</a>
+        <a href="Kolej_Sztolnia.html" class="monument">Kolej wąskowa na sztolni</a>
+        <a href="Kościół_w_Paczółtowicach.html" class="monument">Kościół w Paczółtowicach</a>
+        <a href="Stary_Młyn.html" class="monument">Stary młyn</a>
+        <a href="Vauxhall.html" class="monument">Vauxhall</a>
+    </div>
+
+    <!-- Ramka z tekstem, większa i pod listą -->
+    <div class="center-frame">
+        <div class="frame-text">
+ 
+
+The parish cemetery in Krzeszowice, on Solec Hill, is one of the region's most beautiful necropolises, renowned for its monuments made of black Dębnik limestone. Its heart is the neo-Gothic Chapel of St. Stanislaus – the mausoleum of General Józef Chłopicki. Insurgents, soldiers from both world wars, and members of the Potocki family are buried there, and the unique atmosphere is created by old trees and sculptures, such as the famous "Gieniuś" (Gienius). This is a unique place of national remembrance, connecting the history of great families with the fate of the local community.
+
+</div>
+    </div>
+
+    <script>
+        function toggleArrow() {
+            const arrow = document.querySelector(".list");
+            const listgui = document.getElementById("listgui");
+            arrow.classList.toggle("rotate");
+            listgui.classList.toggle("show");
+        }
+    </script>
+
+<div class="gallery">
+    <img src="Cmentarz_1.jpeg"zdjęcie 1">
+    <img src="Cmentarz_2.jpeg" alt="zdjęcie 2">
+    <img src="Cmentarz_3.jpeg" alt="zdjęcie 3">
+</div>
+
+</body>
+</html>
